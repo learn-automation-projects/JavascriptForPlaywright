@@ -1,0 +1,1 @@
+export const laptop = { name: "Laptop", price: 50000 };
